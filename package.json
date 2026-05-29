@@ -2,7 +2,7 @@
   "name": "path-definition-provider",
   "displayName": "path-definition-provider",
   "description": "",
-  "version": "0.0.1",
+  "version": "1.0.1",
   "engines": {
     "vscode": "^1.120.0"
   },
@@ -12,7 +12,12 @@
   "activationEvents": [
     "onStartupFinished"
   ],
+  "publisher": "Creeperasha",
+  "repository": {
+    "url": "https://github.com/Ae-Mc/path-definition-provider"
+  },
   "main": "./out/extension.js",
+  "license": "MIT",
   "contributes": {
     "commands": [
       {
