@@ -2,7 +2,7 @@
   "name": "path-definition-provider",
   "displayName": "path-definition-provider",
   "description": "",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "engines": {
     "vscode": "^1.120.0"
   },
@@ -19,12 +19,22 @@
   "main": "./out/extension.js",
   "license": "MIT",
   "contributes": {
-    "commands": [
-      {
-        "command": "path-definition-provider.helloWorld",
-        "title": "Hello World"
+    "configuration": {
+      "title": "Path Upward Definition Provider",
+      "properties": {
+        "pathUpwardDefinitionProvider.fileExtensions": {
+          "type": "array",
+          "default": [
+            ".proto",
+            ".nlg"
+          ],
+          "items": {
+            "type": "string"
+          },
+          "description": "List of file extensions where the definition provider should be enabled."
+        }
       }
-    ]
+    }
   },
   "scripts": {
     "vscode:prepublish": "npm run compile",

@@ -7,6 +7,19 @@ export function activate(context: vscode.ExtensionContext) {
 
 	const provider: vscode.DefinitionProvider = {
 		provideDefinition(document, position) {
+			const config = vscode.workspace.getConfiguration(
+				'pathUpwardDefinitionProvider'
+			);
+
+			const extensions: string[] =
+				config.get('fileExtensions', []);
+
+			const currentExt =
+				path.extname(document.uri.fsPath);
+
+			if (!extensions.includes(currentExt)) {
+				return;
+			}
 
 			const range = document.getWordRangeAtPosition(
 				position,
@@ -69,7 +82,7 @@ export function activate(context: vscode.ExtensionContext) {
 
 	context.subscriptions.push(
 		vscode.languages.registerDefinitionProvider(
-			{ scheme: 'file', pattern: '**/*.proto' },
+			{ scheme: 'file' },
 			provider
 		)
 	);
