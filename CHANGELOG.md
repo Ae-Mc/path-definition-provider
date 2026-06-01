@@ -6,6 +6,10 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 
 ## [Unreleased]
 
+### Changed
+
+- Updated README with configuration documentation for supported file extensions
+
 ## [1.1.0] - 2026-05-29
 
 ### Added

@@ -2,7 +2,7 @@
   "name": "path-definition-provider",
   "displayName": "path-definition-provider",
   "description": "",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "engines": {
     "vscode": "^1.120.0"
   },
