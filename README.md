@@ -104,9 +104,40 @@ Run extension host:
 - Press `F5`
 - or use `Run Extension` from the Debug panel
 
+## Configuration
+
+The list of supported file extensions is configurable. You can customize which file types the definition provider should work with by modifying the `pathUpwardDefinitionProvider.fileExtensions` setting in your VS Code `settings.json`.
+
+### Default Configuration
+
+By default, the extension works with the following file extensions:
+
+```json
+"pathUpwardDefinitionProvider.fileExtensions": [
+  ".proto",
+  ".nlg"
+]
+```
+
+### Custom Configuration
+
+To add or modify the supported file extensions, add this to your user or workspace settings:
+
+```json
+{
+  "pathUpwardDefinitionProvider.fileExtensions": [
+    ".proto",
+    ".nlg",
+    ".txt",
+    ".md",
+    ".json"
+  ]
+}
+```
+
 ## Usage
 
-1. Open any .proto file
+1. Open any file with a supported extension (by default: `.proto`, `.nlg`)
 2. Place cursor on a path
 3. Press:
    - `F12`
